@@ -1,0 +1,5 @@
+{
+  "name": "Student Management System",
+  "description": "A micro student management system with student and faculty portals, profile management, and ID verification.",
+  "requestFramePermissions": []
+}
